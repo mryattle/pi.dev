@@ -44,7 +44,9 @@
     "npm:pi-subagents",
     "npm:pi-lens",
     "npm:pi-web-access",
-    "npm:context-mode"
+    "npm:context-mode",
+    "npm:pi-cc-header",
+    "npm:pi-compact-tools"
   ],
   "externalEditor": "nvim",
   "extensionChangelogVersions": {
@@ -52,6 +54,21 @@
     "{\"source\":\"npm:pi-durable-subagents\",\"scope\":\"user\"}": "1.8.0",
     "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
     "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.5.3",
-    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0"
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
+    "{\"source\":\"npm:pi-compact-tools\",\"scope\":\"user\"}": "0.18.0"
+  },
+  "quietStartup": true,
+  "clearOnStart": true,
+  "ccHeader": {
+    "color": "a",
+    "ver": 1,
+    "grad": true,
+    "lines": false,
+    "pkg": false,
+    "speed": 50,
+    "slogan": "See ... that was nothing, but that's how it always begins ... very small",
+    "sloganOn": true,
+    "sloganColor": true,
+    "disabled": false
   }
 }
