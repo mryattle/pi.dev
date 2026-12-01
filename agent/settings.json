@@ -57,7 +57,7 @@
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
     "{\"source\":\"npm:pi-compact-tools\",\"scope\":\"user\"}": "0.18.0"
   },
-  "quietStartup": true,
+  "quietStartup": false,
   "clearOnStart": true,
   "ccHeader": {
     "color": "a",
