@@ -1,6 +1,8 @@
 # Credenziali e configurazione potenzialmente sensibile
 /agent/auth.json
 /agent/models.json
+/agent/web-search.json
+/web-search.json
 .env
 .env.*
 
@@ -10,6 +12,10 @@
 /agent/models-store.json
 /agent/npm/
 /agent/tmp/
+/agent/pi-subagents/last-seen-version.json
+/agent/pi-web-access/last-seen-version.json
+/agent/web-search-cache/
+/web-search-cache/
 
 # Conserva solo la configurazione dei subagent
 /durable-subagents/*

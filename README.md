@@ -4,7 +4,7 @@ Personal configuration and local extensions for [Pi](https://pi.dev/).
 
 ## Restore on another machine
 
-1. Install Git, Node.js 22.19 or newer, and Pi. For example, with npm:
+1. Install Git, Node.js 22.19 or newer, and Pi 1.2.0 or newer (required by `pi-subagents`). For example, with npm:
 
    ```sh
    npm install -g --ignore-scripts @earendil-works/pi-coding-agent
@@ -26,8 +26,19 @@ Personal configuration and local extensions for [Pi](https://pi.dev/).
 
 5. Check `agent/settings.json` and `durable-subagents/config.json` for models available to your account. The configured external editor is `nvim`; install it or change that setting if needed. The Herdr integration is inactive unless its environment variables are present.
 
+6. In Pi, run `/lens-health` and `/subagents-doctor` to check the extensions. Ask for a web search using a public, non-sensitive query to check web access. Inspect any warnings; individual language tools and search providers may need additional setup.
+
+## Extensions and setup
+
+The package list in `agent/settings.json` is the source of truth. In particular:
+
+- `pi-lens` provides code navigation and diagnostics. Many language tools work without configuration, but some require project configuration or external tools; `/lens-tools` shows their availability.
+- `pi-web-access` provides web search and content retrieval. Search can work without a separate API key via Exa or eligible Codex authentication. Optional provider settings and keys can be supplied in `agent/web-search.json`; keep this file private. Search queries and retrieved content may be sent to external providers.
+- `pi-subagents` handles ordinary delegation, reviews and parallel work. `pi-durable-subagents` is intended for persistent, recoverable workflows. The orchestration policy is in `agent/AGENTS.md`; review and include it when committing the setup. Durable workflows pause when Pi quits under the current settings.
+- `pi-context-preview`, `ponytail` and the Tokyo Night theme provide context inspection, coding guidance and appearance respectively. Local extensions are in `agent/extensions/`.
+
 ## What is not restored
 
-Authentication, session history, project trust decisions, cached model catalogs, installed package files, and durable-subagent execution state are kept local. Custom provider configuration in `agent/models.json` is also excluded because it may contain secrets; recreate it separately if needed.
+Authentication, session history, project trust decisions, cached model catalogs, installed package files, and durable-subagent execution state are kept local. Custom provider configuration in `agent/models.json` and optional web-access settings in `agent/web-search.json` are also excluded because they may contain secrets; recreate them separately if needed.
 
 Package versions are not pinned in `agent/settings.json`, so a new machine may install newer versions. Review extensions and package sources before running configuration from a repository you do not trust.
