@@ -4,7 +4,7 @@ Personal configuration and local extensions for [Pi](https://pi.dev/).
 
 ## Restore on another machine
 
-1. Install Git, Node.js 22.19 or newer, and Pi 1.2.0 or newer (required by `pi-subagents`). For example, with npm:
+1. Install Git, Node.js 24.15.0 or newer (required by `context-mode`), and Pi 1.2.0 or newer (required by `pi-subagents`). For example, with npm:
 
    ```sh
    npm install -g --ignore-scripts @earendil-works/pi-coding-agent
@@ -26,7 +26,7 @@ Personal configuration and local extensions for [Pi](https://pi.dev/).
 
 5. Check `agent/settings.json` and `durable-subagents/config.json` for models available to your account. The configured external editor is `nvim`; install it or change that setting if needed. The Herdr integration is inactive unless its environment variables are present.
 
-6. In Pi, run `/lens-health` and `/subagents-doctor` to check the extensions. Ask for a web search using a public, non-sensitive query to check web access. Inspect any warnings; individual language tools and search providers may need additional setup.
+6. In Pi, run `/lens-health` and `/subagents-doctor` to check the extensions, and ask Pi to run the `ctx_doctor` tool to check `context-mode`. Ask for a web search using a public, non-sensitive query to check web access. Inspect any warnings; individual language tools and search providers may need additional setup.
 
 ## Extensions and setup
 
@@ -35,6 +35,8 @@ The package list in `agent/settings.json` is the source of truth. In particular:
 - `pi-lens` provides code navigation and diagnostics. Many language tools work without configuration, but some require project configuration or external tools; `/lens-tools` shows their availability.
 - `pi-web-access` provides web search and content retrieval. Search can work without a separate API key via Exa or eligible Codex authentication. Optional provider settings and keys can be supplied in `agent/web-search.json`; keep this file private. Search queries and retrieved content may be sent to external providers.
 - `pi-subagents` handles ordinary delegation, reviews and parallel work. `pi-durable-subagents` is intended for persistent, recoverable workflows. The orchestration policy is in `agent/AGENTS.md`; review and include it when committing the setup. Durable workflows pause when Pi quits under the current settings.
+- `context-mode` manages large tool outputs and searchable context; its settings are in `agent/settings.json`.
+- `pi-cc-header` customizes the header, and `pi-compact-tools` controls tool display. Run `/compact-tools` to choose a style; `agent/compact-tools.json` is restored with this repository.
 - `pi-context-preview`, `ponytail` and the Tokyo Night theme provide context inspection, coding guidance and appearance respectively. Local extensions are in `agent/extensions/`.
 
 ## What is not restored

@@ -60,6 +60,7 @@
   "quietStartup": false,
   "clearOnStart": true,
   "ccHeader": {
+    "readOnlyConfig": true,
     "color": "a",
     "ver": 1,
     "grad": true,
