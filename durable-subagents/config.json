@@ -1,3 +1,4 @@
 {
-  "defaultModel": "openai-codex/gpt-6-luna:low"
+  "defaultModel": "openai-codex/gpt-6-luna:low",
+  "onQuit": "pause"
 }

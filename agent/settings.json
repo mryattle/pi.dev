@@ -26,6 +26,16 @@
       }
     }
   },
+  "contextMode": {
+    "excludeTools": [
+      "subagent",
+      "subagents",
+      "fetch_content",
+      "get_search_content",
+      "source_check",
+      "session_search"
+    ]
+  },
   "packages": [
     "npm:pi-context-preview",
     "npm:pi-durable-subagents",
@@ -33,11 +43,9 @@
     "npm:@dietrichgebert/ponytail",
     "npm:pi-subagents",
     "npm:pi-lens",
-    "npm:pi-web-access"
+    "npm:pi-web-access",
+    "npm:context-mode"
   ],
-  "durableSubagents": {
-    "onQuit": "pause"
-  },
   "externalEditor": "nvim",
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-context-preview\",\"scope\":\"user\"}": "0.1.3",
