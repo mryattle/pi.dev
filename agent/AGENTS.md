@@ -36,3 +36,17 @@ Prefer `subagents` for:
 - Use isolated Git worktrees for concurrent write operations.
 - Reuse shared agent definitions.
 - Check existing durable runs before starting replacement work.
+
+## Subagent quota exhaustion recovery
+
+When a subagent fails because of provider quota exhaustion, insufficient credits, or usage limits:
+
+- Preserve the original run ID and session files.
+- Do not launch a replacement subagent.
+- Do not switch to another model or provider without explicit user approval.
+- Inform the user that the provider quota has been exhausted.
+- Wait for the user to confirm that the quota is available again.
+- Resume the original failed subagent using its run ID and persisted session.
+- Preserve the original model, thinking level, context, and worktree.
+- Continue from the existing progress instead of restarting the task.
+- Inspect failed runs associated with the current parent session before launching new work.
