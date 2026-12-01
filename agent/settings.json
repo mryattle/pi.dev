@@ -1,0 +1,21 @@
+{
+  "lastChangelogVersion": "1.7.0",
+  "defaultProvider": "openai-codex",
+  "defaultModel": "gpt-6.1-terra",
+  "defaultThinkingLevel": "high",
+  "theme": "tokyo-night",
+  "packages": [
+    "npm:pi-context-preview",
+    "npm:pi-durable-subagents",
+    "npm:@wierdbytes/pi-tokyo-night",
+    "npm:@dietrichgebert/ponytail"
+  ],
+  "durableSubagents": {
+    "onQuit": "pause"
+  },
+  "externalEditor": "nvim",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-context-preview\",\"scope\":\"user\"}": "0.1.3",
+    "{\"source\":\"npm:pi-durable-subagents\",\"scope\":\"user\"}": "1.8.0"
+  }
+}

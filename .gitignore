@@ -1,0 +1,20 @@
+# Credenziali e configurazione potenzialmente sensibile
+/agent/auth.json
+/agent/models.json
+.env
+.env.*
+
+# Stato locale, cache e dipendenze installate da Pi
+/agent/sessions/
+/agent/trust.json
+/agent/models-store.json
+/agent/npm/
+/agent/tmp/
+
+# Conserva solo la configurazione dei subagent
+/durable-subagents/*
+!/durable-subagents/config.json
+
+# File di sistema e dipendenze
+.DS_Store
+node_modules/
