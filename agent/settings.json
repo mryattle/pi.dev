@@ -46,7 +46,8 @@
     "npm:pi-web-access",
     "npm:context-mode",
     "npm:pi-cc-header",
-    "npm:pi-compact-tools"
+    "npm:pi-compact-tools",
+    "npm:@gotgenes/pi-permission-system"
   ],
   "externalEditor": "nvim",
   "extensionChangelogVersions": {
@@ -55,7 +56,9 @@
     "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
     "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.5.3",
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
-    "{\"source\":\"npm:pi-compact-tools\",\"scope\":\"user\"}": "0.18.0"
+    "{\"source\":\"npm:pi-compact-tools\",\"scope\":\"user\"}": "0.18.0",
+    "{\"source\":\"npm:pi-coder\",\"scope\":\"user\"}": "0.9.11",
+    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "46.1.0"
   },
   "quietStartup": false,
   "clearOnStart": true,

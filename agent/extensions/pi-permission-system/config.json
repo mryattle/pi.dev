@@ -1,0 +1,35 @@
+{
+  "$schema": "https://raw.githubusercontent.com/gotgenes/pi-packages/main/packages/pi-permission-system/schemas/permissions.schema.json",
+  "debugLog": false,
+  "permissionReviewLog": true,
+  "forwardingTimeoutMs": 600000,
+  "permission": {
+    "*": "allow",
+    "path": {
+      "*": "allow",
+      "*.env": "ask",
+      "*.env.*": "ask",
+      "*.env.example": "allow",
+      "~/.ssh/*": "deny",
+      "~/.aws/*": "deny",
+      "~/.gnupg/*": "deny"
+    },
+    "bash": {
+      "*": "allow",
+      "rm *": "ask",
+      "rm -rf *": "deny",
+      "sudo *": "ask",
+      "chmod *": "ask",
+      "chown *": "ask",
+      "git push *": "ask",
+      "git push": "ask",
+      "git reset *": "ask",
+      "git clean *": "ask",
+      "git restore *": "ask",
+      "git rebase *": "ask",
+      "git commit *": "ask",
+      "docker system prune *": "allow"
+    },
+    "external_directory": "ask"
+  }
+}

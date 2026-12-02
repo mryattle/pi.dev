@@ -8,6 +8,7 @@
 
 # Stato locale, cache e dipendenze installate da Pi
 /agent/sessions/
+/agent/cache/
 /agent/trust.json
 /agent/models-store.json
 /agent/npm/

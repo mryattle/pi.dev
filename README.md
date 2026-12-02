@@ -36,6 +36,7 @@ The package list in `agent/settings.json` is the source of truth. In particular:
 - `pi-web-access` provides web search and content retrieval. Search can work without a separate API key via Exa or eligible Codex authentication. Optional provider settings and keys can be supplied in `agent/web-search.json`; keep this file private. Search queries and retrieved content may be sent to external providers.
 - `pi-subagents` handles ordinary delegation, reviews and parallel work. `pi-durable-subagents` is intended for persistent, recoverable workflows. The orchestration policy is in `agent/AGENTS.md`; review and include it when committing the setup. Durable workflows pause when Pi quits under the current settings.
 - `context-mode` manages large tool outputs and searchable context; its settings are in `agent/settings.json`.
+- `@gotgenes/pi-permission-system` controls tool permissions; its configuration is in `agent/extensions/pi-permission-system/config.json`. Use `/permission-system` to open its settings.
 - `pi-cc-header` customizes the header, and `pi-compact-tools` controls tool display. Run `/compact-tools` to choose a style; `agent/compact-tools.json` is restored with this repository.
 - `pi-context-preview`, `ponytail` and the Tokyo Night theme provide context inspection, coding guidance and appearance respectively. Local extensions are in `agent/extensions/`.
 
