@@ -9,8 +9,8 @@
     "maxThinking": "high",
     "agentOverrides": {
       "scout": {
-        "model": "openai-codex/gpt-6.1-sol",
-        "thinking": "low"
+        "model": "openai-codex/gpt-6.1-terra",
+        "thinking": "medium"
       },
       "planner": {
         "model": "openai-codex/gpt-6.1-sol",
@@ -21,8 +21,8 @@
         "thinking": "medium"
       },
       "reviewer": {
-        "model": "openai-codex/gpt-6.1-terra",
-        "thinking": "medium"
+        "model": "openai-codex/gpt-6.1-sol",
+        "thinking": "high"
       }
     }
   },

@@ -25,3 +25,4 @@
 # File di sistema e dipendenze
 .DS_Store
 node_modules/
+/agent/extensions/pi-permission-system/logs
